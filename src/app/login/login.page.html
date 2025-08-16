@@ -1,0 +1,30 @@
+<body>
+  
+  <div class="login-container">
+    <h3 class="mb-4 text-black">Welcome</h3>
+
+    <div class="mb-3 text-success" *ngIf="Storedurl">
+       <i class="fa fa-check-circle"></i> URL found
+    </div>
+    <div class="mb-3 text-danger" *ngIf="!Storedurl">
+     <i class="fa fa-exclamation-triangle"></i>  URL Not found!
+  </div>
+
+
+  <div class="mb-3 text-success" *ngIf="StoredLocation">
+    <i class="fa fa-check-circle"></i> Device Configuration Found
+ </div>
+ <div class="mb-3 text-danger" *ngIf="!StoredLocation">
+  <i class="fa fa-exclamation-triangle"></i>  Device Configuration Not found!
+</div>
+    <!-- <div class="mb-3">
+        <input type="text" class="form-control" [(ngModel)]="UserName" placeholder="Username">
+    </div> -->
+    <!-- <div class="mb-3">
+        <input type="password" class="form-control" [(ngModel)]="Password"  placeholder="Password">
+    </div> -->
+    <button (click)="Login()"  class="btn login-btn">Continue</button>
+    <p (click)="ChangeConfig()" class="configure">Change configuration...?</p>
+  </div>
+  
+  </body>

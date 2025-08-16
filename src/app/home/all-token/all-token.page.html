@@ -1,0 +1,98 @@
+<!-- <body> -->
+
+  <section class="screen-wrp">
+    <div class="serv-text">
+      <div class="container_fluid"*ngIf="viewType === 'token'">
+        <div class="row ">
+          <div class="col-md-9">
+                <div [ngClass]="Ads.length==0?'scren-bg-no-bord':'scren-bg'">
+              <!-- scren-bg -->
+              <!-- <img src="assets/images/screen-pic.png" alt="" class="adimage "> -->
+              <div *ngIf="AdImage">
+                <img [src]="AdImage" class="adimage " />
+              </div>
+              
+              <div *ngIf="AdVideo">
+                <video 
+                  *ngIf="Videotype=='normal'"
+                  [src]="AdVideo" 
+                  autoplay
+                  
+                  playsinline
+                  (ended)="onVideoEnded()"
+                  class="adimagevid w-100">
+                </video>
+                   <iframe
+                   *ngIf="Videotype=='youtube'"
+                   class="adimagevid w-100"
+                    [src]="sanitizedUrl"
+                    frameborder="1"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen
+                  ></iframe>
+              </div>
+              
+            
+            </div>
+            <div class="token-room">
+              <div class="fist"><span>Room</span><span>Token</span></div>
+              <div class="token-txt" (click)="OnDoctorClick(items)" *ngFor="let items of doctors;let i = index"><span>{{items.RoomNo}}</span><span>{{items.TokenNo}}</span></div>
+              <!-- <div class="token-txt"><span>126</span><span>02</span></div>
+              <div class="token-txt"><span>127</span><span>03</span></div>
+              <div class="token-txt"><span>128</span><span>04</span></div>
+              <div class="token-txt"><span>127< /span><span>03</span></div>
+              <div class="token-txt"><span>128</span><span>04</span></div>
+              <div class="token-txt"><span>127</span><span>03</span></div>
+              <div class="token-txt"><span>128</span><span>04</span></div> -->
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="log-remd ">
+              <img [src]="imageSrc==null||undefined?'../../assets/images/remdedi-lgl.png':imageSrc" alt="" class="w-100">
+            
+            </div>
+            <app-doctors-token
+            [Token]="SelectedToken"
+            [Room]="SelectedRoom"
+            [Doctor]="SelectedDoctor"
+            [Department]="SelectedDepartment"
+            [DoctorImage]="SelectedDoctorImage"
+            [CalledToken]="false"
+          ></app-doctors-token>
+          </div>
+        </div>
+        <!-- <div class="news"><span class="mark">
+            <div id="marquee">
+              <li><span class="marquee-text"> {{footerscrol}}</span></li>
+            </div>
+          </span><span class="remd"><img [src]="footerimg==null||undefined?'../../assets/images/remdedi-lgl.png':footerimg" alt=""></span></div> -->
+      </div>
+
+
+      <div class="special-div fade-in-out" *ngIf="viewType === 'details'">
+        <app-token-details 
+          [Token]="SelectedToken"
+          [Room]="SelectedRoom"
+          [Doctor]="SelectedDoctor"
+          [Department]="SelectedDepartment"
+          [PatientName]="SelectedPatientName"
+          [Enquiry]="SelectedEnquiry"
+          [MRD]="SelectedMRD"
+          [TokenCatId]="SelectedCatId"
+          [BillHdrId]="SelectedBillHdrId"
+          [DoctorImage]="SelectedDoctorImage">
+        </app-token-details>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+<!-- </body> -->

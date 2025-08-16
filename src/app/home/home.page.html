@@ -1,0 +1,26 @@
+<body>
+
+<!--  -->
+
+  <section class="screen-wrp">
+<router-outlet></router-outlet>
+
+<!-- <div class="footer fixed-bottom">
+    <div class="footer-content">
+      <div class="marquee">
+        {{footerscrol}}
+      </div>
+      <div class="footer-img">
+        <img [src]="footerimg" loading="lazy" class="footerimg" alt="Logo">
+      </div>
+    </div>
+  </div> -->
+   <div class="news" style="margin-bottom: 0.8vh;"><span class="mark">
+    <div id="marquee">
+      <li><span class="marquee-text fw-bold"> {{footerscrol}}</span></li>
+    </div>
+  </span><span class="remd"><img [src]="footerimg==null||undefined?'../../assets/images/remdedi-lgl.png':footerimg" alt=""></span></div>
+</section>
+  
+  
+</body>

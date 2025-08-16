@@ -1,0 +1,89 @@
+
+
+
+<!-- <section class="screen-wrp p-0"> -->
+  <h1 class="pat-nt-name">{{PatientName}} </h1>
+  <div class="serv-text">
+    <div class="container_fluid p-1">
+      <div class="row ">
+        <div class="col-4 ">
+
+          <div class="log-remd1"><img [src]="LogoimageSrc" alt="" class="w-100"></div>
+
+          <div class="popup-ct-btm">
+            <div class="mrd-wp-left">
+              <span class="top">MRD No.</span>
+              <span class="bottom">{{MRD}}</span>
+
+            </div>
+
+            <div class="eq-date-time d-block">
+              <div class="mrd-wp-right">
+                <span class="top">Enquiry / Appointment</span>
+                <span class="bottom">{{Enquiry}}</span>
+
+              </div>
+
+           
+
+             
+
+              </div>
+
+        
+
+
+            </div>
+        </div>
+        <div class="col-5">
+
+          <div class="popup-ct">
+            <div class="doc-lft-wp1">
+              <div class="left-dc riht-dct">
+                <span>
+
+                  <h6>Token No</h6> 
+                  
+                  {{Token}}</span>
+              </div>
+              <div class="riht-dct">
+                <span>
+                  <h6>Room No</h6>
+                  {{Room}}</span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="eq-date-time">
+           
+
+          <div class="mrd-wp-date-time text-center">
+           <span>{{ currentTime | date:'hh:mm a ' }}</span> <span class="text-end">{{ currentTime | date:'EEEE' }}</span> 
+           <br><span>{{ currentTime | date:'dd-MMM-yyyy' }} </span>
+            </div>
+
+           
+
+            </div>
+
+          
+
+        </div>
+        <div class="col-md-3">
+          <div class="docto-wp"><img [src]="imageSrc==null||undefined?'../../assets/images/doctor-pic.png':imageSrc"  style="max-height: 52vh;" class="  w-100" alt=""></div>
+          <div class="docto-txt">
+            <h2>{{Doctor}}</h2>
+            <h5>{{Department}}</h5>
+            
+          </div>
+        </div>
+      </div>
+      <!-- <div class="news"><span class="mark">
+          <div id="marquee">
+            <li><span class="marquee-text">{{footerscrol}}</span></li>
+          </div>
+        </span><span class="remd"><img [src]="footerimg" alt=""></span></div> -->
+    </div>
+  </div>
+<!-- </section> -->

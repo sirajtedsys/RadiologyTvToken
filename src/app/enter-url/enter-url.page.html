@@ -1,0 +1,68 @@
+<!-- <div class="container center-screen">
+  <div class="url-input-container text-center">
+      <h3 class="mb-4">Enter URL</h3>
+      <form>
+          <div class="form-group">
+              <input type="url" class="form-control" id="urlInput" placeholder="Enter URL" required>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit</button>
+      </form>
+  </div>
+</div> -->
+<body>
+  
+<div class="url-input-container " *ngIf="ViewType=='config'">
+  <h3>Enter URL </h3>
+  <form>
+    <div class="form-group">
+        <select name="ur" id="ur" [(ngModel)]="ur" class="form-select">
+            <option value="http://">http</option>
+            <option value="https://">https</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <input type="url" class="form-control" name="urlinput" [(ngModel)]="Url" id="urlInput" placeholder="e.g., 192.0.0.0:8100" required>
+    </div>
+   
+      <button type="submit" (click)="AddUrl()" class="btn btn-custom">Confirm Url</button>
+  </form>
+</div>
+<div class="url-input-container "*ngIf="ViewType=='Location'">
+    <h3>Device Configuration </h3>
+    <p>Incase Device id is not generated automatically Generate using below button</p>
+    <form>
+        
+        <button class="btn btn-outline-success active"  (click)="GetDeviceID()">Generate Device Id</button>
+        <div class="row">
+            <div class="col-12">
+                <div class="form-group ">
+                        <label for="Deviceid">Device Id</label>
+                        <input type="text" disabled class="form-control" name="Deviceid" [(ngModel)]="Deviceid" id="Deviceid" placeholder="device id" >
+      
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="form-group ">
+                        <label for="DevName">Device Name</label>
+                        <input type="text"  class="form-control" name="DevName" [(ngModel)]="DevName" id="DevName" placeholder="Device Name" >
+      
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="form-group">
+                    <label for="Location">Display Location</label>
+                    <select name="Location" id="Location" [(ngModel)]="Location" class="form-select">
+                        <option value="0">Select Location</option>
+                        <option [value]="items.Id" *ngFor="let items of LocationList">{{items.Title}}</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+ 
+        <button  (click)="ConfirmConfiguration()" class="btn btn-custom">Confirm </button>
+    </form>
+    
+        <a (click)="ViewType='config'"> Change App Configuration</a>
+  </div>
+
+</body>

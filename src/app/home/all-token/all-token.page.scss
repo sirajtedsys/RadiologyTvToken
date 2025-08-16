@@ -1,0 +1,96 @@
+// .screen-container {
+//     width: 100%;
+//     height: 100%;
+//     // padding: 10px;
+//     display: flex;
+//     justify-content: stretch;
+//     align-items: center;
+//     // background-color: #0a3d62; /* Same blue background */
+//   }
+  
+//   .scroll-container {
+//     display: flex;
+//     overflow-x: auto;
+//     gap: 10px;
+//     scroll-snap-type: x mandatory;
+//     width: 100%;
+//     // padding: 20px 0;
+//   }
+  
+//   .token-card {
+//     flex: 0 0 calc(33.33% - 20px); /* 3 items fully filling the screen with gap */
+//     scroll-snap-align: center;
+//     // background-color: white;
+//     // padding: 20px;
+//     border-radius: 10px;
+//     // box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     justify-content: space-between;
+//     height: 75vh; /* Adjust based on design */
+//     box-sizing: border-box;
+//   }
+  
+//   .scroll-container::-webkit-scrollbar {
+//     display: none; /* Hide scrollbar for a cleaner look */
+//   }
+
+
+
+
+// .doctor-scroll-container {
+//     display: flex;
+//     overflow-x: auto;
+//     // gap: 15px;
+//     // padding: 10px;
+//     scroll-snap-type: x mandatory;
+//     scroll-behavior: smooth;
+//     -ms-overflow-style: none;  /* For Internet Explorer */
+//   scrollbar-width: none;     /* For Firefox */
+// }
+
+// .doctor-scroll-container::-webkit-scrollbar {
+//   display: none;  /* For Webkit browsers like Chrome, Safari */
+// }
+  
+//   .doctor-card-wrapper {
+//     flex: 0 0 auto;
+//     width: calc(100% / 3 - 10px);
+//     scroll-snap-align: start;
+//   }
+
+//   .full-width {
+//     width: 100%;
+//     flex: 0 0 auto;
+//   }
+  
+//   .half-width {
+//     flex: 0 0 auto;
+//     width: calc(100% / 2 - 10px);
+//     scroll-snap-align: start;
+//   }
+
+.scren-bg{
+  min-height: 63vh;
+}
+  
+.adimage {
+  width: 100%;
+  min-height: 63vh !important;
+  max-height: 63vh !important;
+  // object-fit: cover;
+  // display: block;
+}
+.adimagevid {
+  width: 100%;
+  min-height: 63vh !important;
+  max-height: 63vh !important;
+  object-fit: cover;
+  display: block;
+}
+
+.scren-bg-no-bord{
+  border: 1px solid;
+  min-height: 63vh;
+}

@@ -1,0 +1,150 @@
+// // .headerimg{
+// //     width: 300px;
+// //     height: 80px;
+// // }
+
+// // // .footerimg{
+// // //     // width: 300px;
+// // //     height: auto;
+// // //     z-index: 1040;
+// // // }
+
+// body {
+//     background-color: #f8f9fa;
+//     margin: 0;
+//     padding: 0;
+//     height: 100vh;
+//     display: flex;
+//     flex-direction: column;
+//   }
+
+//   .header {
+//     height: 60px;
+//     display: flex;
+//     justify-content: flex-end;
+//     align-items: center;
+//     padding: 0 20px;
+//     background: transparent;
+//   }
+
+//   .header img {
+//     height: 40px;
+//   }
+
+//   .main-content {
+//     flex: 1;
+//     display: flex;
+//     padding: 20px;
+//     gap: 20px;
+//   }
+
+//   .left-section {
+//     flex: 3;
+//     display: flex;
+//     flex-direction: column;
+//     gap: 20px;
+//   }
+
+//   .left-section .big-image {
+//     flex: 2;
+//     background: url('../../assets/images/doctors.png') no-repeat center center;
+//     background-size: cover;
+//     border-radius: 12px;
+//     min-height: 515px;
+//     border: black 1px solid;
+//   }
+
+//   .left-section .token-details {
+//     flex: 1;
+//     // background: #007bff;
+//     color: white;
+//     border-radius: 12px;
+//     // padding: 20px;
+//     display: flex;
+//     gap: 15px;
+//     flex-wrap: wrap;
+//   }
+
+//   .token-box {
+//     background: #dbdbdb;
+//     color: #007bff;
+//     border-radius: 8px;
+//     padding: 10px 15px;
+//     min-width: 120px;
+//     text-align: center;
+//     font-weight: bold;
+//   }
+
+//   .right-section {
+//     flex: 1;
+//     background: white;
+//     border-radius: 12px;
+//     padding: 0;
+//     display: flex;
+//     flex-direction: column;
+//     overflow: hidden;
+//     box-shadow: 0 0 10px rgba(0,0,0,0.1);
+//   }
+  
+//   .doctor-photo-container {
+//     // flex: 1;
+//     background: #e9ecef;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//   }
+  
+//   .doctor-photo-container img.doctor-image {
+//     width: 100%;
+//     height: auto;
+//     // border-radius: 50%;
+//     object-fit: cover;
+//   }
+  
+//   .doctor-details {
+//     flex: 1;
+//     padding: 20px;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//   }
+  
+//   .doctor-name {
+//     font-size: 22px;
+//     font-weight: bold;
+//     text-align: center;
+//     margin-bottom: 8px;
+//   }
+  
+//   .doctor-department {
+//     font-size: 16px;
+//     color: #007bff;
+//     text-align: center;
+//     margin-bottom: 20px;
+//   }
+  
+//   .doctor-info-box {
+//     width: 100%;
+//     background: #007bff;
+//     color: white;
+//     border-radius: 8px;
+//     padding: 10px;
+//     margin-bottom: 10px;
+//     text-align: center;
+//   }
+  
+
+//   .footer {
+//     height: 50px;
+//     display: flex;
+//     justify-content: flex-end;
+//     align-items: center;
+//     padding: 0 20px;
+//     background-color: transparent;
+//     font-size: 14px;
+//   }
+
+//   .footer img {
+//     height: 30px;
+//     margin-right: 10px;
+//   }

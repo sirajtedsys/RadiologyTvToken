@@ -1,0 +1,50 @@
+<!-- <body> -->
+<!-- <div class="doctor-page" [ngClass]="CalledToken==true?' bg-lightshow':''">
+    <div class="header-doc text-center">
+      <h2 class="text-center font-sizead">{{Department}}</h2>
+   
+    </div>
+  
+    <div class="token-room">
+      <div class="info-box-doc">
+        <div class="font-sizead">TOKEN NO</div>
+        <div class="font-sizead-token">{{Token}}</div>
+      
+      </div>
+      <div class="info-box-doc">
+        <div class="font-sizead">ROOM NO</div>
+        <div class="font-sizead-token">{{Room}}</div>
+      
+      </div>
+    </div>
+  
+    <div class="doctor-card">
+      <div class="doctor-icon">
+        <img [src]="imageSrc" *ngIf="imageSrc" alt="Doctor" class="do_img" >
+      </div>
+    
+    </div>
+  
+    <div class="doctor-name">{{Doctor}}</div>
+    <div class="speciality pb-5">{{Department}}</div>
+</div> -->
+    <!-- <div class="mt-4" style="color: #000; font-weight: bold;">
+  </div>
+    </div> -->
+  
+  <!-- </body> -->
+
+
+  <div class="docto-wp text-center"><img [src]="imageSrc==null||undefined?'../../assets/images/doctor-pic.png':imageSrc" style="max-height: 40vh;" class="w-100  text-center" alt=""></div>
+            <div class="docto-txt ">
+              <h3 class="">{{Doctor}}</h3>
+              <h4 class="">{{Department}}</h4>
+              <div class="doc-lft-wp">
+                <div class="left-dc riht-dct">
+                  <h6>Token No</h6><span>{{Token}}</span>
+                </div>
+                <div class="riht-dct" >
+                  <h6>Room No</h6><span>{{Room}}</span>
+                </div>
+              </div>
+            </div>

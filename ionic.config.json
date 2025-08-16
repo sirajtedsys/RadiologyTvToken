@@ -1,0 +1,7 @@
+{
+  "name": "TvToken",
+  "integrations": {
+    "cordova": {}
+  },
+  "type": "angular"
+}
